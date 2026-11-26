@@ -1,7 +1,8 @@
 # Health Insurance Basics for Healthcare Workers
 
-Welcome. This manual explains health insurance in plain English, step by step,
-for nurses, aides, techs, and other healthcare workers.
+Welcome. Health insurance can feel overwhelming, especially when you're focused
+on caring for others. This manual walks you through it in plain English, step
+by step — no jargon, no condescension, just what you need to know.
 
 **Education only.** This is not medical advice, insurance advice, or a
 replacement for your plan documents, HR benefits team, or a licensed

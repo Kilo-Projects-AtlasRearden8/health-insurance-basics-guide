@@ -90,6 +90,13 @@ ongoing conditions might pick Plan B to save on premiums and fund an HSA.
 - **Special enrollment:** Life events like marriage, birth, adoption, or losing
   other coverage can open a window outside open enrollment.
 
+## If you leave or change jobs
+
+If you leave a job that provided health insurance, you may be able to keep that
+coverage temporarily through COBRA or a state continuation program. You usually
+have a limited window to elect it, and you may pay the full premium yourself.
+Check with HR or your plan for details and deadlines.
+
 ## Next step
 
 Once you have a plan, learn how claims work: [Claims](claims.md).
