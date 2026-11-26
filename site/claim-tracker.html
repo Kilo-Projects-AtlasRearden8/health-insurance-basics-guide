@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim Tracker — Printable Worksheet</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .tracker-table td { height: 34px; }
+  .tracker-table td input[type="text"] { width: 100%; border: 1px solid var(--line); border-radius: 4px; padding: 4px 6px; font-size: 0.95rem; }
+  .tracker-table td input:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+  .totals td { font-weight: 600; background: var(--panel); }
+  .sig-row { margin-top: 18px; display: flex; gap: 30px; }
+  .sig-line { flex: 1; border-top: 1px solid var(--ink); padding-top: 4px; font-size: 0.8rem; color: var(--muted); }
+  .print-hint { display: none; }
+  @media print {
+    body { background: #fff; }
+    .site-header, .nav, .site-footer, .no-print, .print-only-hide { display: none !important; }
+    main { background: #fff; box-shadow: none; }
+    section { padding: 0; }
+    h2 { border-bottom: 2px solid #000; }
+    .print-hint { display: block; font-size: 0.8rem; color: #444; margin-bottom: 14px; }
+    .tracker-table td input[type="text"] { border: none; background: transparent; }
+    .no-print-button { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header no-print">
+  <div class="wrap">
+    <h1>Claim Tracker: Printable Worksheet</h1>
+    <p>Track your health insurance claims by hand &bull; Asdale Dynamics, LLC</p>
+    <p class="credit">Education only &bull; Published by Asdale Dynamics, LLC</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="nav" aria-label="Guide sections">
+    <ul>
+      <li><a href="index.html">Start here</a></li>
+      <li><a href="plans.html">Plans</a></li>
+      <li><a href="claims.html">Claims</a></li>
+      <li><a href="appeals.html">Appeals</a></li>
+      <li><a href="terms.html">Key terms</a></li>
+      <li><a href="claim-tracker.html" class="active">Claim tracker (printable)</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <h2>Claim Tracker</h2>
+    <p class="print-hint">Print this page (File &rarr; Print) and fill it in by hand. One row per claim.</p>
+
+    <div class="callout warn no-print">
+      <p><strong>Education only.</strong> This worksheet is not a substitute for your insurer's records. Match each Explanation of Benefits (EOB) to the provider's bill before you pay.</p>
+    </div>
+
+    <h3>My coverage at a glance</h3>
+    <table class="tracker-table">
+      <tr><td style="width:28%">Insurer</td><td style="width:22%">Member ID</td><td>Member services phone</td><td>Plan year</td></tr>
+      <tr><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Deductible</td><td>Out-of-pocket max</td><td colspan="2">Notes</td></tr>
+      <tr><td></td><td></td><td colspan="2"></td></tr>
+    </table>
+
+    <h3>Claim log</h3>
+    <table class="tracker-table">
+      <thead>
+        <tr>
+          <th style="width:4%">#</th>
+          <th style="width:12%">Date of service</th>
+          <th style="width:16%">Provider</th>
+          <th style="width:16%">Type of service</th>
+          <th style="width:11%">Amount charged</th>
+          <th style="width:12%">Paid by insurer</th>
+          <th style="width:10%">You owe</th>
+          <th style="width:9%">Date paid</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>6</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>7</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>8</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>9</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>10</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <p class="no-print" style="font-size:0.85rem; color:var(--muted);">Status options: submitted, paid, denied, appealed, resolved</p>
+
+    <h3>Denials and appeals log</h3>
+    <table class="tracker-table">
+      <thead>
+        <tr>
+          <th style="width:10%">Claim #</th>
+          <th style="width:22%">Denial reason</th>
+          <th style="width:14%">Appeal date</th>
+          <th style="width:16%">Appeal sent by</th>
+          <th style="width:14%">Decision date</th>
+          <th>Result</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+
+    <h3>Year-to-date totals</h3>
+    <table class="tracker-table totals">
+      <tr>
+        <td>Deductible met so far</td>
+        <td>Out-of-pocket paid so far</td>
+        <td>Out-of-pocket max remaining</td>
+      </tr>
+      <tr>
+        <td></td><td></td><td></td>
+      </tr>
+    </table>
+
+    <div class="sig-row">
+      <div class="sig-line">Completed by / date</div>
+      <div class="sig-line">Reviewed with insurer on</div>
+    </div>
+
+    <h3>Tips</h3>
+    <ul>
+      <li>Keep EOBs and bills together in a folder or envelope.</li>
+      <li>Compare each EOB to the provider's bill before paying.</li>
+      <li>Appeal denied claims before the deadline in the denial letter.</li>
+      <li>Bring this worksheet to appointments so you can record dates and services.</li>
+    </ul>
+
+    <p class="no-print no-print-button" style="margin-top:24px;">
+      <button onclick="window.print()">Print this worksheet</button>
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer no-print">
+  <div class="wrap">
+    <p>Education only &bull; Copyright (c) 2026 Asdale Dynamics, LLC &bull; MIT License</p>
+    <p>More plain-English guides: <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a></p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
